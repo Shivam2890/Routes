@@ -8,8 +8,6 @@ shivamkori2999_db_user
 
 YLgUcH7TNqtDv3eg
 
-uri string
-mongodb+srv://shivamkori2999_db_user:YLgUcH7TNqtDv3eg@cluster0.d6yvnnk.mongodb.net/?appName=Cluster0
 
 check the provied email id is in valid-user collection
 in valid-user we have first static user data arr of string( which is email id )
