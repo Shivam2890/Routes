@@ -10,9 +10,7 @@ const app = express()
 app.use(express.json())
 app.use(cors())
 
-// const db_uri = "mongodb+srv://shivamkori2999_db_user:YLgUcH7TNqtDv3eg@cluster0.d6yvnnk.mongodb.net/?appName=Cluster0/ai-interviewIq"
 
-// const db_uri = "mongodb+srv://shivamkori2999_db_user:YLgUcH7TNqtDv3eg@cluster0.d6yvnnk.mongodb.net/ai-interviewIq"
 
 mongoose.connect(process.env.MONGO_URI).then(() => {
     console.log("db connected")
